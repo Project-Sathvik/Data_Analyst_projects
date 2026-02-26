@@ -19,7 +19,7 @@ Projects
 Project 1 — Sales Performance Analytics Dashboard
 `Project1_Sales_Analytics_Dashboard.ipynb`
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Project-Sathvik/Data_Analytics_projects/blob/main/Project1_Sales_Analytics_Dashboard.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Project-Sathvik/data-analytics-projects/blob/main/Project1_Sales_Analytics_Dashboard.ipynb)
 
 Business problem: A retail business needs visibility into 12 months of sales performance across 5 regions and 5 product categories — but existing reports don't surface YoY trends, regional gaps, or seasonal patterns clearly enough for leadership to act on.
 
@@ -41,7 +41,7 @@ Key outputs:
 Project 2 — Customer Churn Analysis & Prediction
 `Project2_Customer_Churn_Analysis.ipynb`
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Project-Sathvik/Data_Analytics_projects/blob/main/Project2_Customer_Churn_Analysis.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Project-Sathvik/data-analytics-projects/blob/main/Project2_Customer_Churn_Analysis.ipynb)
 
 Business problem: A telecom company is losing customers but doesn't know which customers are at risk or why. They need a way to identify churn drivers and prioritize retention efforts before customers leave.
 
